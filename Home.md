@@ -1,4 +1,4 @@
-                                                                  TAREA DE CONSULTA
+                                                              TAREA DE CONSULTA
 ****_Nombre:_**** Ángel Eduardo Paredes Aguilar
 
 ****_Docente:_**** Ing. Jorge López Vargas
